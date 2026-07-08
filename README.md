@@ -1,86 +1,86 @@
 # BizTranslate AI | IT to Strategic Business Communication
 
-**BizTranslate AI** adalah aplikasi web modern berbasis Next.js yang dirancang khusus untuk menjembatani kesenjangan komunikasi antara tim IT/Teknis dan jajaran eksekutif/manajemen bisnis. Aplikasi ini mengubah log teknis yang rumit, metrik performa, rincian pengujian A/B, metrik Machine Learning (ML), hingga isu Technical SEO menjadi laporan strategis, ringkasan eksekutif, dan rekomendasi bisnis yang siap dipahami oleh para stakeholder bisnis.
+**BizTranslate AI** is a modern Next.js web application designed to bridge the communication gap between IT/Technical teams and business executives/management. It transforms complex technical logs, system metrics, A/B testing details, Machine Learning (ML) performance, and Technical SEO issues into clean, professional strategic reports, executive summaries, and actionable business recommendations.
 
 ---
 
-## 🌟 Fitur Utama (Key Features)
+## 🌟 Key Features
 
-- **Translasi Log Multi-Kategori (Multi-Category Log Translation):**
-  - **A/B Testing & Product Metrics:** Mengubah metrik konversi dan hasil uji statis menjadi peluang pertumbuhan produk dan keuntungan bisnis.
-  - **System Alerts & Infrastructure:** Menerjemahkan log error, latensi server, dan crash rate menjadi dampak kerugian finansial atau risiko retensi pengguna.
-  - **Technical SEO Reports:** Mengubah nilai Core Web Vitals, kegagalan crawling, dan struktur sitemap menjadi metrik visibilitas brand dan potensi hilangnya prospek penjualan.
-  - **Machine Learning & Data Metrics:** Menerjemahkan akurasi model, precision, recall, dan nilai F1-score ke dalam keputusan bisnis yang dapat ditindaklanjuti.
+- **Multi-Category Log Translation:**
+  - **A/B Testing & Product Metrics:** Convert conversion rates and statistical test results into product growth opportunities and revenue impacts.
+  - **System Alerts & Infrastructure:** Translate error logs, server latency, and crash rates into financial impact and user retention risks.
+  - **Technical SEO Reports:** Transform Core Web Vitals, crawling failures, and sitemap structures into brand visibility impact and potential lead losses.
+  - **Machine Learning & Data Metrics:** Translate model accuracy, precision, recall, and F1-score into business decisions and operational insights.
 
-- **Kustomisasi Output Eksekutif (Executive Output Customization):**
-  - **Target Audiens:** Sesuaikan narasi khusus untuk *Board of Directors (BoD)*, *Finance/CFO*, *Marketing/CMO*, atau *Product Management*.
-  - **Gaya Presentasi:** Pilih format ringkasan mulai dari *Executive Summary (Satu Paragraf)*, *Rekomendasi Bisnis Terstruktur*, hingga *Slide Deck Pitch Outline*.
-  - **Pengaturan Nada (Tone):** Pilihan nada formal/konservatif, persuasif, mendesak (urgent), maupun optimis/visioner.
+- **Executive Output Customization:**
+  - **Target Audience:** Tailor the presentation specifically for the *Board of Directors (BoD)*, *Finance/CFO*, *Marketing/CMO*, or *Product Management*.
+  - **Format Styles:** Choose output formats ranging from an *Executive Summary (Single Paragraph)*, structured *Business Recommendations*, to a *Slide Deck Pitch Outline*.
+  - **Tone Adjustment:** Fine-tune the voice and urgency of the summary, with choices like Formal/Conservative, Persuasive, Urgent, or Optimistic/Visionary.
 
 - **Interactive Follow-up Chat:**
-  - Dilengkapi asisten AI interaktif untuk mendiskusikan hasil analisis, menjawab pertanyaan tindak lanjut, dan membantu merancang strategi komunikasi bisnis lebih lanjut.
+  - Includes an integrated AI chat assistant to discuss the translated report, answer follow-up questions, and help build stakeholder communications.
 
-- **Keamanan & Manajemen Kuota Terintegrasi:**
-  - Penanganan eror yang andal termasuk deteksi otomatis batas kuota API (*Rate Limiting*) guna menjamin kestabilan aplikasi.
-
----
-
-## 🎨 Desain dan Estetika (Design Philosophy)
-
-Aplikasi ini dirancang dengan estetika premium yang berfokus pada keterbacaan tinggi dan kenyamanan mata:
-- **Lightning Theme / Cosmic Slate**: Kombinasi warna biru elektrik (#2563eb) dan slate gelap (#3730a3) memberikan nuansa profesional, modern, dan canggih.
-- **Tipografi Harmonis**: Menggunakan font sans-serif untuk antarmuka umum dan "JetBrains Mono" untuk elemen kode/data log teknis.
-- **Mikro-Animasi**: Transisi halus bertenaga `motion/react` pada elemen interaktif untuk meningkatkan pengalaman pengguna.
+- **Robust Error & Quota Handling:**
+  - Gracefully handles and displays API rate limits (*RESOURCE_EXHAUSTED* / 429 errors) with user-friendly messages, preventing app breakage when free-tier quotas are exceeded.
 
 ---
 
-## 🛠️ Teknologi yang Digunakan (Tech Stack)
+## 🎨 Design Philosophy & Aesthetic
+
+This application is crafted with a premium, focused user interface designed for maximum readability and visual appeal:
+- **Lightning Theme / Cosmic Slate**: A polished color palette featuring electric blue (#2563eb) and dark indigo/slate accents (#3730a3) for a modern, executive feel.
+- **Harmonious Typography**: Clean sans-serif fonts for structural UI combined with "JetBrains Mono" for code blocks and raw logs.
+- **Micro-Animations**: Fluid transitions powered by `motion/react` (Framer Motion) on interactive panels, buttons, and alert states.
+
+---
+
+## 🛠️ Tech Stack
 
 - **Framework**: [Next.js 15+ (App Router)](https://nextjs.org/)
-- **Bahasa**: TypeScript (Type Safe)
+- **Language**: TypeScript (Type Safe)
 - **Styling**: Tailwind CSS & @tailwindcss/postcss
-- **Animasi**: Framer Motion (`motion/react`)
-- **AI Engine**: @google/genai SDK (Gemini AI integration)
-- **Komponen**: Lucide Icons & Custom Dynamic SVG Assets
+- **Animations**: Framer Motion (`motion/react`)
+- **AI Integration**: Official `@google/genai` SDK (Gemini AI API)
+- **Icons**: Lucide Icons & Custom Dynamic SVG Assets
 
 ---
 
-## 🚀 Memulai (Getting Started)
+## 🚀 Getting Started
 
-### Prasyarat (Prerequisites)
-Pastikan Anda memiliki Node.js versi 18 ke atas dan npm terinstal pada komputer Anda.
+### Prerequisites
+Make sure you have Node.js 18+ and npm installed on your machine.
 
-### Instalasi & Konfigurasi (Setup & Configuration)
+### Setup & Configuration
 
-1. **Kloning repositori:**
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/victoryantonio/IT-to-Business-Translator.git
    cd IT-to-Business-Translator
    ```
 
-2. **Instal dependensi:**
+2. **Install dependencies:**
    ```bash
    npm install
    ```
 
-3. **Konfigurasi Environment Variables:**
-   Buat file `.env.local` di root direktori atau konfigurasikan Secrets di panel hosting Anda:
+3. **Configure Environment Variables:**
+   Create a `.env.local` file in the root directory:
    ```env
-   # API Key untuk Gemini AI (Wajib di sisi server)
-   GEMINI_API_KEY="masukkan_api_key_gemini_anda"
+   # Gemini API Key (Required on server-side)
+   GEMINI_API_KEY="your_gemini_api_key_here"
    
-   # URL Aplikasi (Opsional untuk callback)
+   # App URL (Optional self-reference)
    APP_URL="http://localhost:3000"
    ```
 
-4. **Jalankan server pengembangan (Development Server):**
+4. **Run the Development Server:**
    ```bash
    npm run dev
    ```
-   Buka [http://localhost:3000](http://localhost:3000) pada browser Anda untuk melihat aplikasi berjalan secara lokal.
+   Open [http://localhost:3000](http://localhost:3000) in your browser to view the app locally.
 
 ---
 
-## 📄 Lisensi (License)
+## 📄 License
 
-Proyek ini berada di bawah kepemilikan pribadi oleh **Antonio Victory Sembiring**. Semua hak dilindungi undang-undang.
+This project is privately owned by **Antonio Victory Sembiring**. All rights reserved.
