@@ -1,0 +1,6 @@
+{
+  "name": "IT to Business Translator",
+  "description": "Ubah log teknis (A/B Test, ML Metrics, Technical SEO) jadi bahasa bisnis yang gampang dipahami manajemen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
